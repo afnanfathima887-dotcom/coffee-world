@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#241811">
+  <meta name="description" content="Find your perfect cup at Coffee World in Kinniya. Thoughtfully made coffee, fresh bakes, and a warm welcome, every day.">
+  <title>Coffee World — A little moment, beautifully brewed</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Coffee World home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none"><path d="M9 15h19v10a8 8 0 0 1-8 8h-3a8 8 0 0 1-8-8V15Z" stroke="currentColor" stroke-width="1.7"/><path d="M28 18h2.5a4 4 0 0 1 0 8H28M15 10c-2-2 2-3 0-5m7 5c-2-2 2-3 0-5M8 36h23" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-name">coffee<span>world</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">Our story</a>
+        <a href="#menu">Menu</a>
+        <a href="#offers">Specials</a>
+        <a href="#contact">Find us</a>
+        <a class="nav-cta" href="#menu">Find your favourite <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content container">
+        <p class="eyebrow hero-eyebrow"><span></span> YOUR NEIGHBOURHOOD COFFEE HOUSE <span></span></p>
+        <h1>Welcome to<br><em>Coffee World</em></h1>
+        <p class="hero-subtitle">Discover the perfect taste of every cup.</p>
+        <a class="button button-light" href="#menu">Explore our menu <span aria-hidden="true">↗</span></a>
+        <div class="hero-note"><span class="hero-note-line"></span><span>GOOD COFFEE. GOOD COMPANY. GOOD DAYS.</span></div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to our story"><span></span> SCROLL TO SLOW DOWN</a>
+    </section>
+
+    <section class="intro section-pad" id="about">
+      <div class="container intro-grid">
+        <div class="intro-images reveal">
+          <img class="intro-main" src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1000&q=85" alt="A warm, sunlit coffee shop interior">
+          <img class="intro-detail" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=85" alt="Freshly brewed coffee on a cafe table">
+          <div class="image-stamp"><span>MADE WITH</span><strong>♥</strong><span>IN KINNIYA</span></div>
+        </div>
+        <div class="intro-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-rule"></span> A LITTLE ABOUT US</p>
+          <h2>More than coffee.<br><em>A feeling.</em></h2>
+          <p class="body-copy">Coffee World is your cosy corner in Kinniya—a place to pause, catch up, and savour something lovely. We believe good coffee brings people together, so every cup is made fresh, with care and the very best ingredients.</p>
+          <p class="body-copy">From your first morning espresso to a slow afternoon with something sweet, there’s always a seat and a warm welcome waiting for you.</p>
+          <a class="text-link" href="#contact">Come say hello <span aria-hidden="true">⟶</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-rule"></span> MADE FRESH, JUST FOR YOU</p>
+            <h2>Good things<br><em>on the menu.</em></h2>
+          </div>
+          <p class="section-aside">The classics you love, made with a little extra care. Find your new favourite.</p>
+        </div>
+        <div class="menu-filters reveal" role="group" aria-label="Filter menu items">
+          <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">Everything <span>10</span></button>
+          <button class="filter-button" type="button" data-filter="coffee" aria-pressed="false">Coffee <span>6</span></button>
+          <button class="filter-button" type="button" data-filter="treats" aria-pressed="false">Treats & bites <span>4</span></button>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card reveal" data-category="coffee"><div class="menu-image"><img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=700&q=80" alt="Cappuccino with delicate latte art" loading="lazy"><span class="menu-number">01</span></div><div class="menu-info"><div><h3>Cappuccino</h3><p>Velvety steamed milk, rich espresso, a cloud of foam.</p></div><span class="price">Rs. 650</span></div></article>
+          <article class="menu-card reveal" data-category="coffee"><div class="menu-image"><img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&w=700&q=80" alt="A freshly pulled espresso" loading="lazy"><span class="menu-number">02</span></div><div class="menu-info"><div><h3>Espresso</h3><p>Bold, beautifully balanced, and gone too soon.</p></div><span class="price">Rs. 450</span></div></article>
+          <article class="menu-card reveal" data-category="coffee"><div class="menu-image"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80" alt="A creamy latte served in a glass" loading="lazy"><span class="menu-number">03</span></div><div class="menu-info"><div><h3>Latte</h3><p>Silky milk and smooth espresso, your everyday comfort.</p></div><span class="price">Rs. 700</span></div></article>
+          <article class="menu-card reveal" data-category="coffee"><div class="menu-image"><img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?auto=format&fit=crop&w=700&q=80" alt="Chocolate mocha topped with foam" loading="lazy"><span class="menu-number">04</span></div><div class="menu-info"><div><h3>Mocha</h3><p>Espresso meets rich chocolate. A little lovely.</p></div><span class="price">Rs. 750</span></div></article>
+          <article class="menu-card reveal" data-category="coffee"><div class="menu-image"><img src="https://images.unsplash.com/photo-1551030173-122aabc4489c?auto=format&fit=crop&w=700&q=80" alt="A cup of black Americano coffee" loading="lazy"><span class="menu-number">05</span></div><div class="menu-info"><div><h3>Americano</h3><p>Espresso, hot water, and all the room to savour it.</p></div><span class="price">Rs. 550</span></div></article>
+          <article class="menu-card reveal" data-category="coffee"><div class="menu-image"><img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=80" alt="Iced coffee topped with milk" loading="lazy"><span class="menu-number">06</span></div><div class="menu-info"><div><h3>Iced Coffee</h3><p>Chilled, refreshing, and just the pick-me-up you need.</p></div><span class="price">Rs. 700</span></div></article>
+          <article class="menu-card reveal" data-category="treats"><div class="menu-image"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=700&q=80" alt="Thick chocolate milkshake" loading="lazy"><span class="menu-number">07</span></div><div class="menu-info"><div><h3>Chocolate Milkshake</h3><p>Cool, creamy, chocolatey joy in every sip.</p></div><span class="price">Rs. 800</span></div></article>
+          <article class="menu-card reveal" data-category="treats"><div class="menu-image"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=80" alt="Golden, flaky croissants fresh from the oven" loading="lazy"><span class="menu-number">08</span></div><div class="menu-info"><div><h3>Butter Croissant</h3><p>Golden, flaky layers. Even better with a flat white.</p></div><span class="price">Rs. 500</span></div></article>
+          <article class="menu-card reveal" data-category="treats"><div class="menu-image"><img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=80" alt="Freshly made toasted sandwich" loading="lazy"><span class="menu-number">09</span></div><div class="menu-info"><div><h3>Toasted Sandwich</h3><p>Toasty, tasty, and made fresh when you order.</p></div><span class="price">Rs. 850</span></div></article>
+          <article class="menu-card reveal" data-category="treats"><div class="menu-image"><img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=700&q=80" alt="A sweet, freshly baked donut" loading="lazy"><span class="menu-number">10</span></div><div class="menu-info"><div><h3>Fresh Donuts</h3><p>A soft, sweet little treat for your coffee break.</p></div><span class="price">Rs. 400</span></div></article>
+        </div>
+        <p class="menu-footnote">All prices in Sri Lankan Rupees. Ask us about today’s freshly baked treats.</p>
+      </div>
+    </section>
+
+    <section class="offer-section" id="offers">
+      <div class="offer-image" role="img" aria-label="Coffee being carefully poured"></div>
+      <div class="offer-copy">
+        <p class="eyebrow"><span class="eyebrow-rule"></span> A LITTLE SOMETHING EXTRA</p>
+        <h2>Your daily<br><em>dose of happy.</em></h2>
+        <p>Make the everyday a little more delicious. Drop by for a coffee-and-croissant combo, find a new seasonal sip, or ask us what’s fresh today.</p>
+        <div class="offer-list">
+          <div><span class="offer-icon">01</span><p><strong>Morning ritual</strong><br>Any regular coffee + butter croissant, together for less.</p></div>
+          <div><span class="offer-icon">02</span><p><strong>Seasonal sips</strong><br>Ask about our barista’s special drink of the month.</p></div>
+          <div><span class="offer-icon">03</span><p><strong>Afternoon pick-me-up</strong><br>Bring a friend and make your coffee break a little sweeter.</p></div>
+        </div>
+        <a class="button button-outline" href="https://wa.me/94750744892" target="_blank" rel="noreferrer">Ask us about today’s specials <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="gallery-section section-pad">
+      <div class="container">
+        <div class="section-heading gallery-heading reveal">
+          <div><p class="eyebrow"><span class="eyebrow-rule"></span> LITTLE MOMENTS, BIG FEELINGS</p><h2>A peek inside<br><em>our world.</em></h2></div>
+          <a class="text-link" href="https://www.instagram.com/" target="_blank" rel="noreferrer">Follow along <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="gallery-grid">
+          <img class="gallery-tall reveal" src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=800&q=85" alt="Barista preparing fresh coffee" loading="lazy">
+          <img class="reveal" src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=700&q=85" alt="Pour-over coffee brewing by hand" loading="lazy">
+          <img class="reveal" src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=700&q=85" alt="Inviting cafe interior with warm light" loading="lazy">
+          <img class="reveal" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=85" alt="A cup of coffee ready to enjoy" loading="lazy">
+          <img class="gallery-wide reveal" src="https://images.unsplash.com/photo-1493857671505-72967e2e2760?auto=format&fit=crop&w=1000&q=85" alt="Friends enjoying a relaxed coffee together" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews-section section-pad">
+      <div class="container reviews-inner">
+        <div class="reviews-heading reveal">
+          <p class="eyebrow"><span class="eyebrow-rule"></span> KIND WORDS, WARM HEARTS</p>
+          <h2>Don’t just take<br><em>our word for it.</em></h2>
+          <p>Our favourite part of every day is seeing you walk through the door.</p>
+          <div class="rating"><span aria-label="5 out of 5 stars">★★★★★</span><strong>5.0</strong><small>MADE BETTER TOGETHER</small></div>
+        </div>
+        <div class="review-cards">
+          <article class="review-card reveal"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“The cosiest little spot in Kinniya. The coffee is always lovely, and they make you feel right at home.”</blockquote><div class="review-person"><span class="avatar">F</span><div><strong>Fathima A.</strong><small>A regular since day one</small></div></div></article>
+          <article class="review-card review-card-offset reveal"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Stopped in for an iced coffee and stayed for the whole afternoon. Such a warm welcome and the best little croissant.”</blockquote><div class="review-person"><span class="avatar avatar-two">M</span><div><strong>Mohamed R.</strong><small>Local coffee lover</small></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div class="container">
+        <div class="contact-top">
+          <div class="contact-copy reveal">
+            <p class="eyebrow"><span class="eyebrow-rule"></span> YOUR TABLE IS WAITING</p>
+            <h2>Come on in.<br><em>Stay a while.</em></h2>
+            <p>Whether it’s your usual or something new, we’ll make it with care. Find us in Kinniya—we can’t wait to see you.</p>
+            <div class="contact-details">
+              <a href="tel:0750744892"><span class="contact-symbol">↗</span><span><small>GIVE US A CALL</small><strong>075 074 4892</strong></span></a>
+              <a href="mailto:afnanfathima887@gmail.com"><span class="contact-symbol">↗</span><span><small>DROP US A NOTE</small><strong>afnanfathima887@gmail.com</strong></span></a>
+              <div><span class="contact-symbol">⌖</span><span><small>COME FIND US</small><strong>Kinniya, Sri Lanka</strong></span></div>
+            </div>
+            <a class="button button-dark" href="https://wa.me/94750744892" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.8a8.4 8.4 0 0 1-12.4 7.4L3.5 20.5l1.3-4.5a8.4 8.4 0 1 1 15.7-4.2ZM8.7 8.3c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.7.4-.2.2-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.9 4.4 4 .6.2 1 .4 1.4.4.6.1 1.1.1 1.5 0 .5-.1 1.6-.7 1.8-1.3.2-.7.2-1.2.1-1.3-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.2l-.8 1c-.2.2-.3.2-.6.1-.3-.1-1.1-.4-2-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.5.3-.4c.1-.2 0-.3 0-.5Z"/></svg> Say hello on WhatsApp <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="map-frame reveal">
+            <iframe title="Map showing Kinniya, Sri Lanka" src="https://maps.google.com/maps?q=Kinniya%2C%20Sri%20Lanka&t=&z=13&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <div class="map-label"><span class="map-pin">⌖</span><span><strong>COFFEE WORLD</strong><small>Kinniya, Sri Lanka</small></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-main">
+        <a class="brand footer-brand" href="#top" aria-label="Coffee World home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M9 15h19v10a8 8 0 0 1-8 8h-3a8 8 0 0 1-8-8V15Z" stroke="currentColor" stroke-width="1.7"/><path d="M28 18h2.5a4 4 0 0 1 0 8H28M15 10c-2-2 2-3 0-5m7 5c-2-2 2-3 0-5M8 36h23" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span><span class="brand-name">coffee<span>world</span></span></a>
+        <p>A little moment, beautifully brewed.<br>Made with love in Kinniya.</p>
+        <div class="footer-social"><a href="https://wa.me/94750744892" target="_blank" rel="noreferrer" aria-label="WhatsApp">WA</a><a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram">IG</a><a href="https://www.facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook">FB</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Coffee World. All rights reserved.</span><div><a href="#home">Home</a><a href="#about">Our story</a><a href="#menu">Menu</a><a href="#contact">Contact</a></div><span>Designed by <strong>Afnan</strong></span></div>
+    </div>
+  </footer>
+</body>
+</html>
