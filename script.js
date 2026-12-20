@@ -16,6 +16,37 @@ navLinks.querySelectorAll("a").forEach((link) => {
   });
 });
 
+const contactForm = document.querySelector("#contact-form");
+const formStatus = document.querySelector("#form-status");
+
+contactForm.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const submitButton = contactForm.querySelector('button[type="submit"]');
+  submitButton.disabled = true;
+  formStatus.textContent = "Sending your message...";
+
+  try {
+    const response = await fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      body: new FormData(contactForm),
+    });
+    const result = await response.json();
+
+    if (!response.ok || !result.success) {
+      throw new Error(result.message || "The message could not be sent.");
+    }
+
+    contactForm.reset();
+    formStatus.textContent = "Thanks! Your message has been sent.";
+  } catch (error) {
+    formStatus.textContent = error instanceof Error
+      ? `${error.message} Please try again.`
+      : "Something went wrong. Please try again.";
+  } finally {
+    submitButton.disabled = false;
+  }
+});
+
 document.querySelectorAll(".filter-button").forEach((button) => {
   button.addEventListener("click", () => {
     const filter = button.dataset.filter;
