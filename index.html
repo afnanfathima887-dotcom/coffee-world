@@ -28,6 +28,7 @@
         <a href="#home">Home</a>
         <a href="#about">Our story</a>
         <a href="#menu">Menu</a>
+        <a href="#video-gallery">Videos</a>
         <a href="#offers">Specials</a>
         <a href="#contact">Find us</a>
         <a class="nav-cta" href="#menu">Find your favourite <span aria-hidden="true">↗</span></a>
@@ -37,15 +38,65 @@
 
   <main>
     <section class="hero" id="home">
+      <img class="hero-background" src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=2200&q=90" alt="" fetchpriority="high">
       <div class="hero-shade"></div>
-      <div class="hero-content container">
-        <p class="eyebrow hero-eyebrow"><span></span> YOUR NEIGHBOURHOOD COFFEE HOUSE <span></span></p>
-        <h1>Welcome to<br><em>Coffee World</em></h1>
-        <p class="hero-subtitle">Discover the perfect taste of every cup.</p>
-        <a class="button button-light" href="#menu">Explore our menu <span aria-hidden="true">↗</span></a>
-        <div class="hero-note"><span class="hero-note-line"></span><span>GOOD COFFEE. GOOD COMPANY. GOOD DAYS.</span></div>
+      <div class="hero-text-slides" aria-live="off">
+        <article class="hero-slide is-active" aria-hidden="false">
+          <div class="hero-content container">
+            <p class="eyebrow hero-eyebrow"><span></span> YOUR NEIGHBOURHOOD COFFEE HOUSE <span></span></p>
+            <h1>DISCOVER THE<br><em>WORLD OF COFFEE</em></h1>
+            <p class="hero-subtitle">Experience the perfect cup.</p>
+            <a class="button button-light" href="#menu">Explore our menu <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="hero-slide" aria-hidden="true">
+          <div class="hero-content container">
+            <p class="eyebrow hero-eyebrow"><span></span> A FRESH MOMENT, MADE FOR YOU <span></span></p>
+            <h2>FRESHLY BREWED<br><em>HAPPINESS</em></h2>
+            <p class="hero-subtitle">Every sip brings a new experience.</p>
+            <a class="button button-light" href="#menu">Find your favourite <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="hero-slide" aria-hidden="true">
+          <div class="hero-content container">
+            <p class="eyebrow hero-eyebrow"><span></span> EVERY CUP, MADE WITH CARE <span></span></p>
+            <h2>YOUR PERFECT<br><em>COFFEE MOMENT</em></h2>
+            <p class="hero-subtitle">Made with passion, served with love.</p>
+            <a class="button button-light" href="#about">Our story <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="hero-slide" aria-hidden="true">
+          <div class="hero-content container">
+            <p class="eyebrow hero-eyebrow"><span></span> SLOW DOWN AND SAVOUR <span></span></p>
+            <h2>ENJOY EVERY<br><em>MOMENT</em></h2>
+            <p class="hero-subtitle">Discover your favourite flavour.</p>
+            <a class="button button-light" href="#contact">Come say hello <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+      <button class="hero-arrow hero-arrow-prev" type="button" aria-label="Previous slide"><span aria-hidden="true">←</span></button>
+      <button class="hero-arrow hero-arrow-next" type="button" aria-label="Next slide"><span aria-hidden="true">→</span></button>
+      <div class="hero-controls" role="group" aria-label="Choose a slide">
+        <button class="hero-dot is-active" type="button" aria-label="Show slide 1" aria-current="true"></button>
+        <button class="hero-dot" type="button" aria-label="Show slide 2"></button>
+        <button class="hero-dot" type="button" aria-label="Show slide 3"></button>
+        <button class="hero-dot" type="button" aria-label="Show slide 4"></button>
       </div>
       <a class="scroll-cue" href="#about" aria-label="Scroll to our story"><span></span> SCROLL TO SLOW DOWN</a>
+    </section>
+
+    <section class="cinematic-section" aria-labelledby="cinematic-title">
+      <video class="cinematic-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1497515114629-f71d768fd07c?auto=format&fit=crop&w=2000&q=85" aria-hidden="true">
+        <source src="https://videos.pexels.com/video-files/3045163/3045163-hd_1920_1080_25fps.mp4" type="video/mp4">
+      </video>
+      <div class="cinematic-shade"></div>
+      <div class="cinematic-copy reveal">
+        <p class="eyebrow">A MOMENT WORTH SAVOURING</p>
+        <h2 id="cinematic-title">THE ART OF<br><em>PERFECT COFFEE</em></h2>
+        <p>Crafted with passion. Enjoyed with love.</p>
+        <a class="button button-light" href="#video-gallery">Watch the moments <span aria-hidden="true">↓</span></a>
+      </div>
+      <span class="cinematic-caption">GOOD THINGS TAKE A LITTLE TIME</span>
     </section>
 
     <section class="intro section-pad" id="about">
@@ -98,7 +149,7 @@
     <section class="offer-section" id="offers">
       <div class="offer-image" role="img" aria-label="Coffee being carefully poured"></div>
       <div class="offer-copy">
-        <p class="eyebrow"><span class="eyebrow-rule"></span> A LITTLE SOMETHING EXTRA</p>
+        <p class="eyebrow"><span class="eyebrow-rule"></span> A LITTLE SOMETHING EXTRA</p> 
         <h2>Your daily<br><em>dose of happy.</em></h2>
         <p>Make the everyday a little more delicious. Drop by for a coffee-and-croissant combo, find a new seasonal sip, or ask us what’s fresh today.</p>
         <div class="offer-list">
@@ -125,6 +176,45 @@
         </div>
       </div>
     </section>
+
+    <section class="video-gallery-section section-pad" id="video-gallery">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-rule"></span> A CLOSER LOOK AT OUR CRAFT</p>
+            <h2>Moments made<br><em>over coffee.</em></h2>
+          </div>
+          <p class="section-aside">Settle in and watch the little details that make every cup special.</p>
+        </div>
+        <div class="video-gallery-grid">
+          <button class="video-card reveal" type="button" data-video="https://videos.pexels.com/video-files/3045163/3045163-hd_1920_1080_25fps.mp4" data-title="Coffee Making">
+            <span class="video-card-image"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=850&q=85" alt="" loading="lazy"><span class="video-play" aria-hidden="true">▶</span><span class="video-duration">WATCH VIDEO</span></span>
+            <span class="video-card-title"><strong>Coffee Making</strong><span>From fresh grounds to first sip <span aria-hidden="true">↗</span></span></span>
+          </button>
+          <button class="video-card reveal" type="button" data-video="https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4" data-title="Latte Art">
+            <span class="video-card-image"><img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=850&q=85" alt="" loading="lazy"><span class="video-play" aria-hidden="true">▶</span><span class="video-duration">WATCH VIDEO</span></span>
+            <span class="video-card-title"><strong>Latte Art</strong><span>A little artistry in every cup <span aria-hidden="true">↗</span></span></span>
+          </button>
+          <button class="video-card reveal" type="button" data-video="https://videos.pexels.com/video-files/3045165/3045165-hd_1920_1080_25fps.mp4" data-title="Barista Experience">
+            <span class="video-card-image"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=850&q=85" alt="" loading="lazy"><span class="video-play" aria-hidden="true">▶</span><span class="video-duration">WATCH VIDEO</span></span>
+            <span class="video-card-title"><strong>Barista Experience</strong><span>Passion, practice, and patience <span aria-hidden="true">↗</span></span></span>
+          </button>
+          <button class="video-card reveal" type="button" data-video="https://videos.pexels.com/video-files/3015510/3015510-hd_1920_1080_25fps.mp4" data-title="Coffee Shop Atmosphere">
+            <span class="video-card-image"><img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=850&q=85" alt="" loading="lazy"><span class="video-play" aria-hidden="true">▶</span><span class="video-duration">WATCH VIDEO</span></span>
+            <span class="video-card-title"><strong>Coffee Shop Atmosphere</strong><span>Your cosy corner in Kinniya <span aria-hidden="true">↗</span></span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="video-dialog" aria-label="Coffee video player">
+      <div class="video-dialog-bar">
+        <p class="video-dialog-title"></p>
+        <button class="video-dialog-close" type="button" aria-label="Close video">×</button>
+      </div>
+      <video controls playsinline></video>
+      <p class="video-dialog-status" role="status" aria-live="polite"></p>
+    </dialog>
 
     <section class="reviews-section section-pad">
       <div class="container reviews-inner">
